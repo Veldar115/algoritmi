@@ -1,17 +1,17 @@
 graph = {}
 graph['start'] = {}
-graph['start']['a'] = 6
-graph['start']['b'] = 2
+graph['start']['a'] = 8
+graph['start']['b'] = 4
 graph['a'] = {}
-graph['a']['finish'] = 1
+graph['a']['finish'] = 4
 graph['b'] = {}
-graph['b']["a"] = 7
-graph["b"]["finish"] = 5
+graph['b']["a"] = 3
+graph["b"]["finish"] = 7
 graph["finish"] = {}
 print(graph)
 
 costs = {}
-costs["a"] = 6
+costs["a"] = 1
 costs["b"] = 2
 costs["finish"] = float("inf")
 print(costs["finish"])
